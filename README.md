@@ -132,7 +132,7 @@ Hi, I'm **Furqan** — a **Flutter & Full-Stack Mobile Engineer** building produ
       <td align="center"><img src="assets/lucky_rat.png" width="44" height="44" alt="Lucky Rat Roulette"></td>
       <td><b>Lucky Rat Roulette: Mouse Game</b></td>
       <td>Interactive arcade roulette mobile game built with custom Flutter animations</td>
-      <td align="center"><i>In Review on Play Store</i></td>
+     <td align="center"><a href="https://play.google.com/store/apps/details?id=com.rat.luckyratroulette">View on Play Store</a></td>
     </tr>
     <tr>
       <td align="center"><img src="assets/pdf_all_in_one.png" width="44" height="44" alt="Lucky Rat Roulette"></td>
